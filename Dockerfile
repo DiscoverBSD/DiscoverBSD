@@ -1,4 +1,4 @@
-FROM ruby:3.4.13
+FROM rubylang/ruby:4.1.0
 RUN apt-get update -qq
 
 RUN curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | apt-key add -
